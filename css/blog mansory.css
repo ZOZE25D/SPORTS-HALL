@@ -1,0 +1,505 @@
+@font-face {
+    font-family: "OpenSans-variablfont";
+    src: url('../fonts/OpenSans-VariableFont_wdth\,wght.ttf');
+}
+
+body{
+    font-family: 'OpenSans-variablfont';
+}
+
+
+:root{
+    --main-color:#EF5350;
+    --background-16:#161616;
+    --background-1D:#1d1d1d;
+}
+
+
+.nav-item .nav-link{
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+.nav-item .nav-link:hover{
+    color: var(--main-color);
+}
+
+
+.nav-item .nav-link.active{
+    color: var(--main-color);
+    /* position: relative; */
+}
+
+.nav-item{
+    position: relative;
+    
+}
+
+.nav-item .nav-link.active::before{
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 2px;
+    background-color: var(--main-color);
+    top: -22px;
+    left: 0px;
+}
+
+.nav-item .nav-link.join{
+    background-color: #ffffff;
+    color: black;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+
+.nav-item .nav-link.join:hover{
+    background-color: var(--main-color);
+    color: #ffffff;
+}
+
+
+
+
+
+
+.dropdown-menu{
+    border-radius: 1PX;
+    -webkit-border-radius: 1PX;
+    -moz-border-radius: 1PX;
+    -ms-border-radius: 1PX;
+    -o-border-radius: 1PX;
+    width: 200px;
+    background-color: var(--main-color);
+    transition: 0.4s all;
+    -webkit-transition: 0.4s all;
+    -moz-transition: 0.4s all;
+    -ms-transition: 0.4s all;
+    -o-transition: 0.4s all;
+    /* display: none; */
+}
+
+.dropdown-menu .dropdown-item{
+    transition: 0.6s all;
+    -webkit-transition: 0.6s all;
+    -moz-transition: 0.6s all;
+    -ms-transition: 0.6s all;
+    -o-transition: 0.6s all;
+}
+
+.dropdown-menu .dropdown-item:hover{
+    background-color: #db312f;
+}
+
+
+
+.dropdown-menu[data-bs-popper] {
+    left: -80px;
+}
+
+
+
+
+
+/* ----------------------------------------------------------------------------------------------------------------------- */
+
+header{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.4) , rgba(0, 0, 0, 0.4)) ,url(../images/Question.jpg);
+    height: 45vh;
+    background-size: 100% 250%;
+}
+
+
+
+header h1{
+    font-size: 62px;
+    color: #ffffff;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+
+header .breadcrumb .home a , header .breadcrumb .blog a{
+    text-decoration: none;
+    color: #999999;
+    font-size: 15px;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+
+header .breadcrumb .active{
+    color: #ffffff;
+}
+
+header .breadcrumb .blog a:hover , header .breadcrumb .home a:hover{
+    color: var(--main-color);
+}
+
+
+.breadcrumb-item+.breadcrumb-item::before{
+    color: #999999;
+}
+
+
+/* -------------------------------------------------------------------------------- */
+.mansory{
+    background-color: var(--background-1D);
+}
+
+
+
+.mansory .card{
+    border: unset;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    background-color: var(--background-1D);
+    border-bottom: 1px solid var(--background-1D);
+}
+
+.mansory .card .card-body{
+    padding-left: 0;
+}
+
+.mansory .card .card-body h5 a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+
+
+.mansory .card .card-body h5 a:hover{
+    color: var(--main-color);
+}
+
+.mansory .card .card-body p:nth-child(2){
+    color: #999999;
+    font-size: 15px;
+}
+
+.mansory .card .card-body p:nth-child(2) span a{
+    text-decoration: none;
+    color: #999999;
+    font-size: 15px;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+
+.mansory .card .card-body p:nth-child(2) span a:hover{
+    color: var(--main-color);
+}
+
+
+.mansory .card .card-body p:nth-child(3){
+    font-size: 15px;
+    color: #999999;
+    line-height: 1.9rem;
+}
+
+.mansory .card .card-body .button{
+    font-size: 14px;
+    width: fit-content;
+}
+
+.mansory .card .card-body .button a{
+    text-decoration: none;
+    color: #999999;
+    margin-right: 5px;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+.mansory .card .card-body .button i{
+    text-decoration: none;
+    color: #999999;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+    cursor: pointer;
+}
+
+
+.mansory .card .card-body .button:hover a{
+    color: var(--main-color);
+}
+
+
+.mansory .card .card-body .button:hover i{
+    color: var(--main-color);
+    transform: translateX(7px);
+    -webkit-transform: translateX(7px);
+    -moz-transform: translateX(7px);
+    -ms-transform: translateX(7px);
+    -o-transform: translateX(7px);
+}
+
+
+
+.carousel-indicators [data-bs-target]{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+
+.mansory .card .card-body.quote{
+    background-color: var(--main-color);
+    padding: 20px 15px;
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    -o-transition: 0.5s all;
+    position: relative;
+}
+
+.mansory .card .card-body.quote:hover{
+    background-color: #333333;
+}
+
+
+.mansory .card .card-body.quote i{
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    color: #999999;
+    font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------------------------------------------------------------------------------------------ */
+
+
+.about{
+    background-color: #1B1B1B;
+}
+
+.about  .top h2{
+    font-size: 17px;
+    font-weight: 800;
+}
+.about .about-us .bottom p{
+    font-size: 14px;
+    color: #797979;
+}
+
+.about .opening .bottom li{
+    color: #797979;
+    font-size: 14px;
+}
+.about .opening .bottom li:not(:last-child){
+    padding: 10px 0;
+    border-bottom: 1px solid #272727;
+}
+
+.about .opening .bottom li:last-child{
+    padding-top: 10px;
+}
+
+.about .contact-detail .bottom li{
+    color: #797979;
+    font-size: 14px;
+}
+.about .contact-detail .bottom li:not(:last-child){
+    padding: 15px 0;
+    border-bottom: 1px solid #272727;
+}
+
+.about .contact-detail .bottom li:last-child{
+    padding-top: 10px;
+}
+
+.about .contact-detail .bottom li a{
+    text-decoration: none;
+    color: #797979;
+    font-size: 14px;
+    transition: 0.5s all;
+    -webkit-transition: 0.5s all;
+    -moz-transition: 0.5s all;
+    -ms-transition: 0.5s all;
+    -o-transition: 0.5s all;
+}
+
+.about .contact-detail .bottom li a:hover{
+    color: #E0E0E0;
+}
+
+
+
+/* ================================================================== */
+
+
+
+
+footer{
+    background-color: #151515;
+}
+
+footer .content p{
+    color: #777777;
+    font-size: 13px;
+}
+
+
+footer .icon-cont{
+    width: 50px;
+    height: 50px;
+    font-size: 17px;
+    color: #777777;
+    background-color: #131313;
+    border-radius: 50%;
+    padding: 15px 15px;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.5s all ease;
+    -webkit-transition: 0.5s all ease;
+    -moz-transition: 0.5s all ease;
+    -ms-transition: 0.5s all ease;
+    -o-transition: 0.5s all ease;
+}
+
+footer .facebook:hover{
+    background-color: #1877f2;
+    color: #ffffff;
+}
+footer .google:hover{
+    background-color: #dd4b39;
+    color: #ffffff;
+}
+footer .tumblr:hover{
+    background-color: #35465c;
+    color: #ffffff;
+}
+footer .twitter:hover{
+    background-color: #14171a;
+    color: #ffffff;
+}
+footer .youtube:hover{
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 991px) {
+    .navbar{
+        background-color: #202020;
+    }
+
+
+    .nav-item .nav-link.active::before{
+    /* content: ''; */
+    position: unset;
+    }
+
+
+    .nav-item .nav-link.join{
+        background-color: unset;
+        color: #999999;
+    
+    }
+
+    .nav-item .nav-link{
+        color: #999999;
+        font-weight: 400;
+        
+        padding-left: 30px;
+    }
+
+    .nav-item .nav-link:not(.nav-link.join){
+        border-bottom: 1px solid #f5f5f5;
+    }
+    
+    .nav-item .nav-link.join:hover{
+        background-color: unset;
+        color: var(--main-color);
+    }
+
+    .navbar-collapse{
+        background-color: #ffffff;
+        padding: 0;
+    }
+
+    .dropdown-menu{
+        width: unset;
+        /* background-color: #ffffff; */
+    }
+
+
+    
+
+    .join .inputs .form-select{
+        width: 100%;
+    }
+
+}
